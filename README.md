@@ -5,7 +5,7 @@ A simple web application to manage tags with single URLs in your Raindrop.io acc
 ## Features
 
 - Fetch all bookmarks from your Raindrop.io account
-- Identify tags that have only one URL associated with them
+- **Identify tags that have only one URL associated with them**
 - Display results in a sortable data table
 - Delete tags from bookmarks directly from the interface
 - Secure API key storage in browser's local storage
